@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/ella_analysis/utils"
+		},
+		{
+			"path": "../../../Downloads/ella_analysis/sophie_com_pkls"
+		},
+		{
+			"path": "../../../Downloads/ella_analysis/utils.egg-info"
+		},
+		{
+			"path": "../../../Downloads/ella_analysis/scratch"
+		},
+		{
+			"path": "../../../Downloads/ella_analysis/figpack"
+		}
+	],
+	"settings": {}
+}
